@@ -26,6 +26,9 @@ export default function Headers(){
                                 <Link to="/book" className="nav-link" >Book</Link>
                             </li>
                             <li className="nav-item">
+                                <Link to="/new" className="nav-link" >NewBook</Link>
+                            </li>
+                            <li className="nav-item">
                                 <Link to="/tim" className="nav-link" >Team</Link>
                             </li>
                             <li className="nav-item">
